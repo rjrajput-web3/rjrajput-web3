@@ -1,16 +1,23 @@
-## Hi there 👋
+## Web3RJ
 
-<!--
-**rjrajput-web3/rjrajput-web3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web3 & crypto researcher. I build onchain tools and hunt bugs in smart contracts and web apps.
 
-Here are some ideas to get you started:
+### What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Bug bounty hunting** — smart contract audits (Solidity, Foundry fork tests) and web/API security testing
+- **Onchain apps** — Solana and EVM dashboards, data tools, hackathon builds
+- **Content** — crypto research and explainers
+
+### Featured projects
+
+- [SolScope](https://github.com/rjrajput-web3/solscope) — Solana long-tail token radar with live CoinGecko data and daily onchain snapshot proofs ([live app](https://solscope-rouge.vercel.app))
+- [StockSage](https://github.com/rjrajput-web3/stocksage) — agentic stock-finance dashboard with onchain decision log
+- [Telegraph Listing Desk](https://github.com/rjrajput-web3/telegraph-listing-desk) — escrow listing desk for token launches
+
+### Stack
+
+Solidity · Foundry · JavaScript/TypeScript · Python · Solana · EVM · REST APIs
+
+### Elsewhere
+
+- X: [@Cryptoworld_01](https://x.com/Cryptoworld_01)
